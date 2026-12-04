@@ -1,222 +1,144 @@
-<!-- ============================================================
-     Rushi-Javiya/Rushi-Javiya  ->  README.md
-     Paste your links where you see "PASTE_..._LINK_HERE"
-     ============================================================ -->
-
-<!-- ========== HEADER BANNER ========== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Rushi%20Javiya&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20AI%20Agent%20Builder%20%E2%80%A2%20Algo%20Trading%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rushi%20Javiya&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agents%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Software%20Engineering&descAlignY=60&descSize=18" width="100%" alt="Rushi Javiya"/>
 
-<!-- ========== TYPING ANIMATION ========== -->
-<a href="https://github.com/Rushi-Javiya">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Rushi+%F0%9F%91%8B;I+build+AI+agents+%26+multi-agent+systems+%F0%9F%A4%96;I+code+in+Python%2C+JavaScript%2C+TypeScript+%26+Java;Gold+(XAUUSD)+algo-trading+tinkerer+%F0%9F%93%88;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://rushi-javiya.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=M.Sc.+Data+Science+student+at+TU+Dortmund;I+build+AI+agents+and+the+tests+that+keep+them+honest;Python+%7C+Java+%7C+TypeScript+%7C+C%2B%2B;Looking+for+a+working+student+role+in+Germany" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rushi-Javiya&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/Rushi-Javiya?label=Followers&style=for-the-badge&logo=github&color=2c5364" alt="followers"/>
-<img src="https://img.shields.io/github/stars/Rushi-Javiya?label=Stars&style=for-the-badge&logo=github&color=2c5364" alt="stars"/>
+<a href="https://rushi-javiya.github.io/"><img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/rushi-javiya1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rushikumarjaviya607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 <br/>
 
-<!-- ========== ABOUT ME ========== -->
-## 👨‍💻 About Me
+## 👋 About me
 
-```python
-class Rushi:
-    name     = "Rushi Javiya"
-    role     = "Developer | AI & Automation Builder"
-    languages = ["Python", "JavaScript", "TypeScript", "Java"]
-    currently = "Building multi-agent AI systems & LangGraph-powered trading tools"
-    interests = ["AI Agents", "LLMs", "Algo Trading", "Full-Stack Web"]
-    fun_fact  = "I let code watch the gold market so I don't have to 🪙"
-```
+I'm a Master's student in **Data Science at TU Dortmund** (Germany). I like building things end to end: I started with Java and JavaScript apps, and now I mostly work in Python on **LLM applications, RAG and multi-agent systems**.
 
-Hey, I'm **Rushi** 👋 — a developer who enjoys turning ideas into working products, from classic **Java** and **JavaScript** apps to modern **AI agent** systems in **Python**.
-Lately I've been deep into **multi-agent architectures, LangGraph, MCP and LLM-driven tooling**, and I've built a risk-gated **XAUUSD day-trading toolkit** for MetaTrader 5 with backtesting and journaling.
-I care about clean code, solid risk management (in code *and* in trading), and shipping things that actually work.
-Open to collaborating on **AI, automation, and full-stack** projects — let's build something cool together! 🚀
+What I care about most is making AI results **checkable**. My projects check answers in code (citations, evaluation scores, risk rules) instead of trusting the model.
+
+I worked as an **AI Engineer (part-time) at Aasthasoft** in a Generative AI team, and as an **AI/ML intern at BISAG-N**, where I built an LLM chat application with a retrieval pipeline.
+
+> 🎯 **Open to:** Working student roles (Werkstudent) in AI / ML / data / software engineering, **20 hours per week, available immediately**.
+> 🇩🇪 **Languages:** English (advanced), German (B1, in progress).
 
 <br/>
 
-<!-- ========== TECH STACK ========== -->
-## 🛠️ Tech Stack
-
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,html,css&perline=6" alt="languages"/>
-</p>
-
-### 🌐 Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,vite,bootstrap&perline=6" alt="frameworks"/>
-</p>
-
-### 🤖 AI / Agents / Automation
-<p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6E56CF?style=for-the-badge" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-0A66C2?style=for-the-badge" alt="Multi-Agent"/>
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=6" alt="databases"/>
-</p>
-
-### 🧰 Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,windows,figma&perline=7" alt="tools"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/MetaTrader%205-1E90FF?style=for-the-badge&logo=metatrader5&logoColor=white" alt="MT5"/>
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"/>
-  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black" alt="ruff"/>
-</p>
-
-<br/>
-
-<!-- ========== FEATURED PROJECTS ========== -->
-## 🚀 Featured Projects
+## 🚀 Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Multi-Agent Research Knowledge Assistant</h3>
-      <p>A multi-agent AI assistant that researches topics and builds a structured knowledge base.</p>
+      <h3>🧪 Agent Lab</h3>
+      <p>Build, version and test RAG agents. Deterministic evaluation (fact coverage, citations, tool choice), a local Llama 3.2 benchmark through Ollama, and a CI gate that fails when the score drops. 109 backend tests.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Multi--Agent-0A66C2?style=flat-square"/>
-      <img src="https://img.shields.io/badge/MIT-green?style=flat-square"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
       <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/Multi-Agent-Research-Knowledge-Assistant">🔗 View Repository</a>
+      <a href="https://github.com/Rushi-Javiya/Agent-Lab">🔗 View repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🪙 XAUUSD Day Trader</h3>
-      <p>New York-session gold trading toolkit for MT5: levels, entries, position sizing, risk gate, backtester, journal and a LangGraph + MCP agent.</p>
+      <h3>💰 Family Portfolio</h3>
+      <p>Encrypted, local-first Windows desktop app that keeps a family's investments in one database. Importers for CAS PDFs and broker files, live prices from free sources, XIRR, FIFO tax lots and fund look-through. 252 passing tests.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+      <br/><br/>
+      <a href="https://github.com/Rushi-Javiya/investment">🔗 View repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 FinSight: Explainable Portfolio Advisor</h3>
+      <p>Stock recommendations with an exact factor breakdown, SHAP explanations for an XGBoost ranker, and a quality gate that drops the ML part if it can't beat chance. Spring Boot + FastAPI + React.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square"/>
+      <br/><br/>
+      <a href="https://github.com/Rushi-Javiya/finsight-xai">🔗 View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Multi-Agent Research Assistant</h3>
+      <p>Stateful LangGraph workflow with supervisor, researcher, writer and reviewer agents. Every claim must cite a real source, otherwise the answer is rejected. Human-in-the-loop review with tests.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MIT-green?style=flat-square"/>
       <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/xauusd-day-trader">🔗 View Repository</a>
+      <a href="https://github.com/Rushi-Javiya/Multi-Agent-Research-Knowledge-Assistant">🔗 View repository</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 Investment</h3>
-      <p>A TypeScript investment project for tracking and managing portfolios.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <h3>🪙 XAUUSD Day Trader</h3>
+      <p>New York-session gold toolkit for MetaTrader 5: key levels, entries, position sizing, a pre-trade risk gate, backtester, journal, and a LangGraph + MCP agent. The model suggests, deterministic code decides. Demo account only.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square"/>
       <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/investment">🔗 View Repository</a>
+      <a href="https://github.com/Rushi-Javiya/xauusd-day-trader">🔗 View repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🚌 Bus-Ease</h3>
-      <p>A bus booking and management web application built with JavaScript.</p>
+      <h3>🌐 Portfolio website</h3>
+      <p>My portfolio with a playable risk-gate simulation, live GitHub data and a hidden terminal.</p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
       <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/Bus-Ease">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏪 Store Management System</h3>
-      <p>A Java-based system to manage store inventory, sales and records.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/Store-Management-System">🔗 View Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🩺 Doctor</h3>
-      <p>A doctor appointment and management web application built with JavaScript.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      <br/><br/>
-      <a href="https://github.com/Rushi-Javiya/Doctor">🔗 View Repository</a>
+      <a href="https://rushi-javiya.github.io/">🔗 Open the site</a>
     </td>
   </tr>
 </table>
 
+Earlier projects: [Store Management System](https://github.com/Rushi-Javiya/Store-Management-System) (Java), [Bus-Ease](https://github.com/Rushi-Javiya/Bus-Ease) and [Doctor](https://github.com/Rushi-Javiya/Doctor) (JavaScript).
+
 <br/>
 
-## 📊 GitHub Stats
+## 🛠️ Tech stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,cpp,r,bash&perline=7" alt="languages"/>
+
+**AI, agents and evaluation**<br/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge" alt="MCP"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/DeepEval-5A5A5A?style=for-the-badge" alt="DeepEval"/>
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" alt="LangSmith"/>
+
+**ML and data**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=7" alt="ml"/>
+
+**Backend, frontend and databases**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,react,vite,tailwind,postgres,sqlite&perline=8" alt="web"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,vscode,linux,windows&perline=8" alt="tools"/>
+
+<br/>
+
+## 🎓 Education
+
+- **M.Sc. Data Science**, TU Dortmund (2025 to present). Focus: AI, Big Data, Statistical Learning, NLP, Deep Learning, Embedded Systems.
+- **B.Tech. Information Technology**, Dharmsinh Desai University, India (2021 to 2025).
+
+<br/>
+
+## 📊 GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Rushi-Javiya&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushi-Javiya&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rushi-Javiya&theme=radical&hide_border=true&background=0d1117" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rushi-Javiya&theme=radical&utcOffset=5.5" height="160" alt="Productive time"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rushi-Javiya&theme=radical" height="160" alt="Repos per language"/>
-
-<br/><br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Rushi-Javiya&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushi-Javiya&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages"/>
 
 </div>
 
 <br/>
 
-<!-- ========== CURRENTLY ========== -->
-## 🔭 What I'm Up To
+## 📬 Contact
 
-| | |
-|---|---|
-| 🔨 **Working on** | Multi-agent AI systems & LLM-driven trading tooling |
-| 🌱 **Learning** | LangGraph, MCP, advanced agent orchestration |
-| 🤝 **Looking to collaborate on** | AI agents, automation, full-stack web apps |
-| 💬 **Ask me about** | Python, JavaScript, TypeScript, Java, AI agents |
-| ⚡ **Fun fact** | I backtest everything — including my coffee intake ☕ |
-
-<br/>
-
-<!-- ========== SOCIALS ========== -->
-## 🌐 Let's Connect
-
-<div align="center">
-
-<!-- LinkedIn -->
-<a href="https://www.linkedin.com/in/rushi-javiya-9a1388265/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<!-- Instagram -->
-<a href="https://www.instagram.com/rushi.javiya/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<!-- X (Twitter) -->
-<a href="https://x.com/JaviyaRushi">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-<!-- Email (use: mailto:youremail@gmail.com) -->
-<a href="mailto:rushikumarjaviya607@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<!-- Portfolio -->
-<a href="https://rushi-javiya.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
-</a>
-<!-- Optional: Resume -->
-<a href="https://drive.google.com/file/d/1llzy6aClYAGLEuh42omPaCkEDOnlfFk0/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Resume-2C5364?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"/>
-</a>
-
-</div>
-
-<br/>
-
-<!-- ========== QUOTE ========== -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quoteCategory=programming" alt="quote"/>
-</div>
-
-<br/>
-
-  <sub>⭐ If you like what you see, drop a star on a repo — it makes my day!</sub>
-</div>
+Best way to reach me is email: **rushikumarjaviya607@gmail.com**, or [LinkedIn](https://www.linkedin.com/in/rushi-javiya1/).
+More about my work: **[rushi-javiya.github.io](https://rushi-javiya.github.io/)**
